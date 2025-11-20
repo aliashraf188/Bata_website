@@ -1,5 +1,6 @@
 .body {
     font-family: "Rubik", sans-serif;
+    background-color: rgb(238, 233, 226);
 }
 
 /* small email header */
@@ -90,6 +91,7 @@
     border-right: none;
 }
 
+
 /* 1st section */
 .main-img {
     width: 100%;
@@ -103,25 +105,29 @@
 
 }
 
-.casual-formal{
+.casual-formal {
     font-size: 18px;
     cursor: pointer;
 }
-.casual-formal:hover{
+
+.casual-formal:hover {
     background-color: cadetblue;
-     box-shadow: 5px 4px 11px 2px rgba(84, 80, 80, 0.8);
+    box-shadow: 5px 4px 11px 2px rgba(84, 80, 80, 0.8);
 
 }
 
 /* cards */
 .card {
     cursor: pointer;
-    
+    box-shadow: 5px 4px 11px 2px rgba(84, 80, 80, 0.8);
+
 }
 
 .card:hover {
-    border: 1px solid black;
+    border: 2px solid rgb(236, 71, 71);
     box-shadow: 6px 4px 13px 0px rgba(125, 86, 86, 0.8);
+    transition: 0.5s 0.2s;
+    transform: scale(1);
 
 }
 
@@ -149,6 +155,10 @@
     color: white;
 }
 
+.card-text {
+    font-weight: 700;
+}
+
 .card-para {
     font-size: 14px;
     padding-left: 8px;
@@ -156,7 +166,7 @@
 }
 
 .card .cart-btn {
-    padding: 2px 30px;
+    padding: 2px 50px;
 }
 
 .card .cart-btn:hover {
